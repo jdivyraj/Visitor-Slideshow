@@ -1,0 +1,21 @@
+# Environment and secrets
+.env
+.env.local
+config/secrets.php
+
+# Temporary files
+*.log
+*.tmp
+
+# Uploaded visitor photos
+uploads/*
+!uploads/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
